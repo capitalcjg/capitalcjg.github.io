@@ -1,0 +1,1 @@
+const toggle=document.querySelector('.menu-btn');const nav=document.querySelector('#main-nav');if(toggle&&nav){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'關閉導覽列':'開啟導覽列')})}
